@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-<title id="title">Alon Blutrich — Building Software</title><desc id="desc">Abstract dark landscape with cyan and violet light.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0a1020"/><stop offset="1" stop-color="#15142a"/></linearGradient><linearGradient id="line"><stop stop-color="#57d9e8"/><stop offset="1" stop-color="#a48aff"/></linearGradient><radialGradient id="glow"><stop stop-color="#4dc5d9" stop-opacity=".28"/><stop offset="1" stop-color="#4dc5d9" stop-opacity="0"/></radialGradient></defs>
-<rect width="1200" height="360" rx="18" fill="url(#bg)"/><circle cx="970" cy="155" r="240" fill="url(#glow)"/>
-<g fill="none" stroke="url(#line)" stroke-width="1.5" opacity=".65"><path d="M590 291 Q710 177 802 225 T1200 133"/><path d="M590 313 Q720 205 817 250 T1200 158"/><path d="M615 336 Q735 234 838 276 T1200 184"/><circle cx="966" cy="149" r="84"/><circle cx="966" cy="149" r="111" opacity=".45"/></g>
-<text x="76" y="141" fill="#eaf6ff" font-family="Segoe UI, Arial, sans-serif" font-size="50" font-weight="700" letter-spacing="2">ALON BLUTRICH</text><text x="78" y="190" fill="#a9c5d5" font-family="Segoe UI, Arial, sans-serif" font-size="20" letter-spacing="5">BUILDING SOFTWARE</text><path d="M78 222h122" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>
-</svg>
